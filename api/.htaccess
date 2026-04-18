@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# ESP32 sketch posts to /api/scan (no .php extension)
+RewriteRule ^scan/?$ scan.php [L,QSA,NC]
